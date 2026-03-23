@@ -5,7 +5,7 @@ Claude Code custom commands, synced across machines via GitHub.
 ## New machine setup
 
 ```bash
-git clone https://github.com/angelvelazquez/claude-config.git ~/Projects/claude-config
+git clone https://github.com/angeliiiv/claude-config.git ~/Projects/claude-config
 cd ~/Projects/claude-config
 bash setup.sh
 ```
